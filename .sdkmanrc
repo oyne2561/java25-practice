@@ -1,0 +1,2 @@
+# このディレクトリに cd すると sdkman が自動で Java 25 に切り替える（sdkman_auto_env=true が必要）
+java=25.0.5.1+2-tem
